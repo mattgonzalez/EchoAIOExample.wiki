@@ -55,6 +55,7 @@ echoaio.AIO_shutdown.restype = None
 echoaio.AIO_shutdown()
 ```
 <br />
+
 ## C++ example
 
 For C++, accessing the API is similar. First, you will need to load the library and then get the function pointers from the library. Here's a C++ example demonstrating how to do this on Windows.
