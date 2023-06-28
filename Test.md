@@ -5,11 +5,10 @@ The Echo AIO Test System is a modular platform for acoustic and audio testing. E
 The API is packaged as shared library - EchoAIOInterface.dll for Windows (32-bit and 64-bit) and EchoAIOInterface.dylib for macOS. The macOS library supports Apple Silicon as well as Intel. API functions follow standard C calling conventions for their respective platforms.
 
 To use the API, load the shared library just like any other. Be sure to call AIO_initialize to set up the DLL and then AIO_shutdown before closing the library.
-
-<br>
-<br>
-<br>
-<br>
+  
+  
+  
+  
 
 ## Python example
 Here's how to use the API from a Python script. You'll need to install the ctypes library to access the shared library. This example demonstrates how to read the input gain setting.
