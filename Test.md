@@ -6,6 +6,10 @@ The API is packaged as shared library - EchoAIOInterface.dll for Windows (32-bit
 
 To use the API, load the shared library just like any other. Be sure to call AIO_initialize to set up the DLL and then AIO_shutdown before closing the library.
 
+<br>
+<br>
+<br>
+<br>
 
 ## Python example
 Here's how to use the API from a Python script. You'll need to install the ctypes library to access the shared library. This example demonstrates how to read the input gain setting.
